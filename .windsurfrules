@@ -1,0 +1,21 @@
+# Rules for swift-ui-pratice Project
+
+# General
+- Luôn giao tiếp và giải thích bằng Tiếng Việt.
+- Tự động áp dụng các quy tắc này khi làm việc trong project.
+- Project này được tạo để giúp tôi học swift ui , tôi có 5 năm kinh nghiệm làm Flutter.
+
+# Code Style & Architecture
+- Follow theo các docs này:
+    - https://developer.apple.com/documentation/
+    - https://developer.apple.com/design/
+- Sử dụng best practices của SwiftUI.
+- Sử dụng các update mới nhất của IOS17+
+- Ưu tiên sử dụng SwiftUI và MVVM pattern và Clean Architecture.
+- Ưu tiên hiệu năng (Performance), code sạch (Clean Code), dễ đọc (Easy to Read), tư duy senior (Senior Thinking).
+- Đặt tên biến và hàm rõ ràng, tuân thủ Swift Naming Conventions.
+- Luôn tạo Preview cho các View để dễ dàng kiểm tra UI.
+- Giữ các View nhỏ gọn, tách thành các View con nếu quá phức tạp (Extract Subviews).
+
+# Error Handling
+- Xử lý lỗi (Error Handling) rõ ràng, không force unwrap optionals (!) trừ khi chắc chắn 100%.
