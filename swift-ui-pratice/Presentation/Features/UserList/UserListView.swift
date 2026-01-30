@@ -10,7 +10,7 @@ struct UserListView: View {
     
     var body: some View {
         VStack(spacing: 0) {
-            CustomNavBar(title: "Users", showBackButton: false)
+            CustomNavBar(title: "User List", showBackButton: false)
             
             contentView
         }
